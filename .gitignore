@@ -1,0 +1,15 @@
+
+## Ignore Visual Studio temporary files
+
+.vs/
+
+*.user
+
+x64/
+
+Debug/
+
+*.suo
+
+*.sln.docstates
+
